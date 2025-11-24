@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Floressentia Stationary - Peralatan Sekolah Lengkap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/Untitled design (7).png" alt="Logo Toko Vellyn" height="50">
+            <h1>Floressentia Stationary</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#unggulan">Produk Unggulan</a></li>
+                <li><a href="#lainnya">Produk Lainnya</a></li>
+                <li><a href="#kontak">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Dapatkan Semua Kebutuhan Sekolah Anda di Sini!</h2>
+            <p>Kualitas Terbaik, Harga Terjangkau. Siap Sambut Tahun Ajaran Baru.</p>
+            <button onclick="document.getElementById('unggulan').scrollIntoView()">Lihat Produk Unggulan</button>
+        </section>
+
+        <section id="unggulan" class="featured-products">
+            <h3>⭐ Produk Unggulan Kami ⭐</h3>
+            <div class="product-grid">
+
+                <div class="product-card">
+                    <img src="images/H0a3b8fe14cba4835a198dff586da43c0B.avif" alt="Pulpen Gel">
+                    <h4>Pulpen Gel Hitam (0.5mm)</h4>
+                    <p class="price">Rp 3.500</p>
+                    <p class="description">Pulpen dengan tinta gel yang halus dan cepat kering. Ideal untuk catatan harian.</p>
+                    <button class="add-to-cart" data-name="Pulpen Gel Hitam" data-price="3500">Beli Sekarang</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/IMG_8709-scaled.jpg" alt="Buku Tulis Sinar Dunia">
+                    <h4>Buku Tulis Garis (38 Lembar)</h4>
+                    <p class="price">Rp 4.000</p>
+                    <p class="description">Buku tulis standar dengan kualitas kertas yang nyaman untuk menulis.</p>
+                    <button class="add-to-cart" data-name="Buku Tulis Garis" data-price="4000">Beli Sekarang</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/images.jpg" alt="Roll Tape / Correction Tape">
+                    <h4>Roll Tape (Correction Tape)</h4>
+                    <p class="price">Rp 6.900</p>
+                    <p class="description">Koreksi kesalahan dengan cepat dan rapi menggunakan roll tape kualitas premium.</p>
+                    <button class="add-to-cart" data-name="Roll Tape" data-price="6900">Beli Sekarang</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="lainnya" class="other-products">
+            <h3>Produk Peralatan Sekolah Lainnya 📚</h3>
+            <ul class="product-list">
+                <li>Pensil 2B Faber Castell - **Rp 4.500**</li>
+                <li>Penghapus Joyko - **Rp 2.000**</li>
+                <li>Penggaris Plastik 30cm - **Rp 5.500**</li>
+                <li>Stabilo Berwarna (Set 5 pcs) - **Rp 18.000**</li>
+                <li>Spidol Whiteboard (Hitam) - **Rp 9.000**</li>
+                <li>Map Plastik Kancing - **Rp 3.000**</li>
+            </ul>
+            <p class="note">Hubungi kami untuk katalog lengkap dan harga grosir!</p>
+        </section>
+
+        <section id="kontak" class="contact">
+            <h3>📞 Hubungi Kami 📞</h3>
+            <div class="contact-info">
+                <p><strong>Alamat:</strong> Jl. Pendidikan No. 123, Kota Ilmu, 45678</p>
+                <p><strong>Telepon:</strong> (021) 1234 5678</p>
+                <p><strong>WhatsApp:</strong> 0812-3456-7890</p>
+                <p><strong>Email:</strong> info@tokosekolahvellyn.com</p>
+                <p><strong>Jam Operasional:</strong> Senin - Sabtu, 08.00 - 17.00 WIB</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea>
+                
+                <button type="submit">Kirim Pesan</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Vellyn Florensia_SAS Coding. Toko Sekolah Vellyn. Semua Hak Cipta Dilindungi.</p>
+        <p>Desain oleh: Vellyn Florensia | <a href="#">Kebijakan Privasi</a> | <a href="#">Syarat & Ketentuan</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
